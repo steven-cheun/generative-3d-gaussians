@@ -69,3 +69,9 @@ Every change to shared code: date, who, what, why.
 
 ## 2026-12-02 - Hector
 - notebooks/04, 05, 06: cut the markdown down to short plain notes (removed internal notes, dates and Drive references; dropped the "Notes for Steven" cell in 06; draft-findings headers are now "Quick summary"). Trimmed a few code comments. No code or outputs changed. CPU only.
+
+## 2026-12-03 - Hector
+- notebooks/04_evaluation.ipynb: removed section 8 (baseline vs improved). It compared the original baseline straight to the two-view runs, which differ in outline and zoom; notebook 06 makes the fair comparison. Dropped the empty "stage 1 only" row and trimmed the join preview to the columns used.
+- notebooks/05_failures.ipynb: figure 4 axis label no longer names a person.
+- notebooks/06_results.ipynb: held-out CLIP print skips the baseline (no per-angle scores) instead of showing NaN.
+- Re-ran all three on CPU so saved outputs match current results. Headline numbers unchanged (0.682, rho 0.56, all 2v-results.md tables match).
